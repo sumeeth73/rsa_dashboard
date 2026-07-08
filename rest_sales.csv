@@ -1,0 +1,101 @@
+order_id,order_date,branch,cuisine,Item_name,qty,unit_price,sales_amount,payment_mode,customer_rating,Month
+1001,2026-01-05,Downtown,Italian,Margherita Pizza,2,12.0,24.0,Credit Card,4.5,January
+1002,2026-01-06,Uptown,Mexican,Chicken Tacos,3,9.5,28.5,Cash,4.0,January
+1003,2026-01-07,Suburbs,Indian,Butter Chicken,1,14.0,14.0,UPI,4.8,January
+1004,2026-01-12,Downtown,Chinese,Fried Rice,2,10.5,21.0,Debit Card,3.9,January
+1005,2026-01-15,Uptown,American,Cheeseburger,1,11.0,11.0,Credit Card,4.2,January
+1006,2026-01-18,Suburbs,Italian,Lasagna,2,15.0,30.0,UPI,4.6,January
+1007,2026-01-22,Downtown,Mexican,Burrito Bowl,1,10.0,10.0,Cash,4.1,January
+1008,2026-01-25,Uptown,Indian,Paneer Tikka,2,12.5,25.0,Credit Card,4.7,January
+1009,2026-01-28,Suburbs,Chinese,Spring Rolls,4,6.0,24.0,Debit Card,3.5,January
+1010,2026-01-30,Downtown,American,Chicken Wings,3,8.0,24.0,UPI,4.3,January
+1011,2026-02-02,Uptown,Italian,Margherita Pizza,1,12.0,12.0,Cash,4.4,February
+1012,2026-02-04,Suburbs,Mexican,Chicken Tacos,2,9.5,19.0,Credit Card,4.2,February
+1013,2026-02-07,Downtown,Indian,Butter Chicken,2,14.0,28.0,Debit Card,4.9,February
+1014,2026-02-11,Uptown,Chinese,Fried Rice,1,10.5,10.5,UPI,4.0,February
+1015,2026-02-14,Suburbs,American,Cheeseburger,3,11.0,33.0,Credit Card,4.5,February
+1016,2026-02-17,Downtown,Italian,Lasagna,1,15.0,15.0,Cash,4.7,February
+1017,2026-02-20,Uptown,Mexican,Burrito Bowl,2,10.0,20.0,UPI,3.8,February
+1018,2026-02-23,Suburbs,Indian,Paneer Tikka,1,12.5,12.5,Debit Card,4.6,February
+1019,2026-02-25,Downtown,Chinese,Spring Rolls,2,6.0,12.0,Credit Card,4.1,February
+1020,2026-02-28,Uptown,American,Chicken Wings,2,8.0,16.0,Cash,4.4,February
+1021,2026-03-03,Suburbs,Italian,Margherita Pizza,3,12.0,36.0,UPI,4.3,March
+1022,2026-03-05,Downtown,Mexican,Chicken Tacos,1,9.5,9.5,Debit Card,4.0,March
+1023,2026-03-09,Uptown,Indian,Butter Chicken,2,14.0,28.0,Credit Card,4.8,March
+1024,2026-03-12,Suburbs,Chinese,Fried Rice,3,10.5,31.5,Cash,4.2,March
+1025,2026-03-15,Downtown,American,Cheeseburger,2,11.0,22.0,UPI,4.6,March
+1026,2026-03-19,Uptown,Italian,Lasagna,1,15.0,15.0,Debit Card,4.5,March
+1027,2026-03-22,Suburbs,Mexican,Burrito Bowl,3,10.0,30.0,Credit Card,3.9,March
+1028,2026-03-25,Downtown,Indian,Paneer Tikka,2,12.5,25.0,Cash,4.7,March
+1029,2026-03-27,Uptown,Chinese,Spring Rolls,1,6.0,6.0,UPI,4.0,March
+1030,2026-03-30,Suburbs,American,Chicken Wings,4,8.0,32.0,Debit Card,4.2,March
+1031,2026-04-02,Downtown,Italian,Margherita Pizza,2,12.0,24.0,Credit Card,4.6,April
+1032,2026-04-04,Uptown,Mexican,Chicken Tacos,2,9.5,19.0,Cash,4.1,April
+1033,2026-04-07,Suburbs,Indian,Butter Chicken,1,14.0,14.0,UPI,4.9,April
+1034,2026-04-10,Downtown,Chinese,Fried Rice,2,10.5,21.0,Debit Card,3.8,April
+1035,2026-04-14,Uptown,American,Cheeseburger,3,11.0,33.0,Credit Card,4.4,April
+1036,2026-04-17,Suburbs,Italian,Lasagna,1,15.0,15.0,Cash,4.3,April
+1037,2026-04-20,Downtown,Mexican,Burrito Bowl,2,10.0,20.0,UPI,4.0,April
+1038,2026-04-23,Uptown,Indian,Paneer Tikka,2,12.5,25.0,Debit Card,4.5,April
+1039,2026-04-26,Suburbs,Chinese,Spring Rolls,3,6.0,18.0,Credit Card,4.2,April
+1040,2026-04-29,Downtown,American,Chicken Wings,1,8.0,8.0,Cash,4.1,April
+1041,2026-05-02,Uptown,Italian,Margherita Pizza,1,12.0,12.0,UPI,4.5,May
+1042,2026-05-05,Suburbs,Mexican,Chicken Tacos,4,9.5,38.0,Debit Card,4.3,May
+1043,2026-05-08,Downtown,Indian,Butter Chicken,2,14.0,28.0,Credit Card,4.7,May
+1044,2026-05-12,Uptown,Chinese,Fried Rice,1,10.5,10.5,Cash,3.7,May
+1045,2026-05-15,Suburbs,American,Cheeseburger,2,11.0,22.0,UPI,4.6,May
+1046,2026-05-19,Downtown,Italian,Lasagna,2,15.0,30.0,Debit Card,4.4,May
+1047,2026-05-22,Uptown,Mexican,Burrito Bowl,1,10.0,10.0,Credit Card,4.2,May
+1048,2026-05-25,Suburbs,Indian,Paneer Tikka,3,12.5,37.5,Cash,4.8,May
+1049,2026-05-28,Downtown,Chinese,Spring Rolls,2,6.0,12.0,UPI,3.9,May
+1050,2026-05-31,Uptown,American,Chicken Wings,3,8.0,24.0,Debit Card,4.3,May
+1051,2026-06-03,Suburbs,Italian,Margherita Pizza,2,12.0,24.0,Credit Card,4.4,June
+1052,2026-06-06,Downtown,Mexican,Chicken Tacos,1,9.5,9.5,Cash,4.0,June
+1053,2026-06-09,Uptown,Indian,Butter Chicken,3,14.0,42.0,UPI,4.9,June
+1054,2026-06-12,Suburbs,Chinese,Fried Rice,2,10.5,21.0,Debit Card,4.1,June
+1055,2026-06-16,Downtown,American,Cheeseburger,1,11.0,11.0,Credit Card,4.5,June
+1056,2026-06-19,Uptown,Italian,Lasagna,2,15.0,30.0,Cash,4.6,June
+1057,2026-06-22,Suburbs,Mexican,Burrito Bowl,2,10.0,20.0,UPI,3.7,June
+1058,2026-06-25,Downtown,Indian,Paneer Tikka,1,12.5,12.5,Debit Card,4.7,June
+1059,2026-06-27,Uptown,Chinese,Spring Rolls,4,6.0,24.0,Credit Card,4.2,June
+1060,2026-06-30,Suburbs,American,Chicken Wings,2,8.0,16.0,Cash,4.4,June
+1061,2026-07-02,Downtown,Italian,Margherita Pizza,3,12.0,36.0,UPI,4.6,July
+1062,2026-07-04,Uptown,Mexican,Chicken Tacos,2,9.5,19.0,Debit Card,4.2,July
+1063,2026-07-05,Suburbs,Indian,Butter Chicken,1,14.0,14.0,Credit Card,4.8,July
+1064,2026-07-06,Downtown,Chinese,Fried Rice,2,10.5,21.0,Cash,4.0,July
+1065,2026-07-07,Uptown,American,Cheeseburger,2,11.0,22.0,UPI,4.3,July
+1066,2026-07-07,Suburbs,Italian,Lasagna,1,15.0,15.0,Debit Card,4.5,July
+1067,2026-07-07,Downtown,Mexican,Burrito Bowl,3,10.0,30.0,Credit Card,4.1,July
+1068,2026-07-07,Uptown,Indian,Paneer Tikka,1,12.5,12.5,Cash,4.6,July
+1069,2026-07-07,Suburbs,Chinese,Spring Rolls,2,6.0,12.0,UPI,3.8,July
+1070,2026-07-07,Downtown,American,Chicken Wings,3,8.0,24.0,Debit Card,4.4,July
+1071,2026-07-07,Uptown,Italian,Margherita Pizza,1,12.0,12.0,Credit Card,4.5,July
+1072,2026-07-07,Suburbs,Mexican,Chicken Tacos,3,9.5,28.5,Cash,4.0,July
+1073,2026-07-07,Downtown,Indian,Butter Chicken,2,14.0,28.0,UPI,4.9,July
+1074,2026-07-07,Uptown,Chinese,Fried Rice,1,10.5,10.5,Debit Card,3.9,July
+1075,2026-07-07,Suburbs,American,Cheeseburger,2,11.0,22.0,Credit Card,4.2,July
+1076,2026-07-07,Downtown,Italian,Lasagna,2,15.0,30.0,Cash,4.7,July
+1077,2026-07-07,Uptown,Mexican,Burrito Bowl,1,10.0,10.0,UPI,4.1,July
+1078,2026-07-07,Suburbs,Indian,Paneer Tikka,2,12.5,25.0,Debit Card,4.6,July
+1079,2026-07-07,Downtown,Chinese,Spring Rolls,3,6.0,18.0,Credit Card,4.3,July
+1080,2026-07-07,Uptown,American,Chicken Wings,1,8.0,8.0,Cash,4.0,July
+1081,2026-07-07,Suburbs,Italian,Margherita Pizza,2,12.0,24.0,UPI,4.4,July
+1082,2026-07-07,Downtown,Mexican,Chicken Tacos,2,9.5,19.0,Debit Card,4.1,July
+1083,2026-07-07,Uptown,Indian,Butter Chicken,1,14.0,14.0,Credit Card,4.8,July
+1084,2026-07-07,Suburbs,Chinese,Fried Rice,3,10.5,31.5,Cash,4.2,July
+1085,2026-07-07,Downtown,American,Cheeseburger,1,11.0,11.0,UPI,4.5,July
+1086,2026-07-07,Uptown,Italian,Lasagna,2,15.0,30.0,Debit Card,4.6,July
+1087,2026-07-07,Suburbs,Mexican,Burrito Bowl,2,10.0,20.0,Credit Card,3.9,July
+1088,2026-07-07,Downtown,Indian,Paneer Tikka,1,12.5,12.5,Cash,4.7,July
+1089,2026-07-07,Uptown,Chinese,Spring Rolls,2,6.0,12.0,UPI,4.1,July
+1090,2026-07-07,Suburbs,American,Chicken Wings,3,8.0,24.0,Debit Card,4.3,July
+1091,2026-07-07,Downtown,Italian,Margherita Pizza,2,12.0,24.0,Credit Card,4.5,July
+1092,2026-07-07,Uptown,Mexican,Chicken Tacos,1,9.5,9.5,Cash,4.0,July
+1093,2026-07-07,Suburbs,Indian,Butter Chicken,2,14.0,28.0,UPI,4.9,July
+1094,2026-07-07,Downtown,Chinese,Fried Rice,2,10.5,21.0,Debit Card,3.8,July
+1095,2026-07-07,Uptown,American,Cheeseburger,3,11.0,33.0,Credit Card,4.4,July
+1096,2026-07-07,Suburbs,Italian,Lasagna,1,15.0,15.0,Cash,4.4,July
+1097,2026-07-07,Downtown,Mexican,Burrito Bowl,2,10.0,20.0,UPI,4.1,July
+1098,2026-07-07,Uptown,Indian,Paneer Tikka,2,12.5,25.0,Debit Card,4.6,July
+1099,2026-07-07,Suburbs,Chinese,Spring Rolls,3,6.0,18.0,Credit Card,4.0,July
+1100,2026-07-07,Downtown,American,Chicken Wings,2,8.0,16.0,Cash,4.2,July
